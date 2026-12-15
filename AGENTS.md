@@ -29,7 +29,7 @@ Meet [QUALITY.md](QUALITY.md) before merge. Catalog and packs: [README.md](READM
 
 ## Skill writing style
 
-Default for skill procedure text in this library. The quality bar stays in [QUALITY.md](QUALITY.md): third-person `description` with trigger phrases, when / skip, checkable **done_when** (commands, artifacts, or Card fields), guards, and the line budget. Do not paste that bar into a skill again. Where both files say Done when, use the QUALITY.md wording above.
+Default for skill procedure text in this library. The quality bar stays in [QUALITY.md](QUALITY.md): third-person `description` with trigger phrases, when / skip, checkable **done_when** (commands, artifacts, or Card fields), guards, and the line budget. Do not paste that bar into a skill again.
 
 Long English still belongs in `references/` and loads only if the skill body is not enough ([progressive disclosure](QUALITY.md#progressive-disclosure)). A formal header may stay when a symbol carries a rule a sentence cannot.
 

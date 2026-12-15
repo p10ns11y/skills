@@ -290,6 +290,8 @@ Descriptions must be **third-person**, **specific**, and include **trigger terms
 
 Author new skills with [author-workflow-skill](author-workflow-skill/SKILL.md).
 
+**Credit:** the step shape in [ste-orwell-writing](ste-orwell-writing/SKILL.md) is ASD-STE100 Simplified Technical English. The plain-English reason follows George Orwell: short words, active voice, and no extra word. Skill bodies state the rules and do not name the authors.
+
 ### Portable workflows (Grok `.rhai`)
 
 Grok Build runs **background workflows** as Rhai scripts. They are **not** skills and **not** installed by `grok plugin install`.

@@ -3,8 +3,8 @@ name: ste-orwell-writing
 description: >-
   Writes each skill step in ASD-STE100 Simplified Technical English and writes
   each reason in plain English. Use when you author or edit a SKILL.md, when
-  the user asks for STE, Simplified Technical English, Orwell plain English,
-  a Why this exists opening, or a Why line under each step, or when the user
+  the user asks for STE, Simplified Technical English, a Why this exists
+  opening, or a Why line under each step, or when the user
   runs /ste-orwell-writing.
 ---
 
@@ -12,7 +12,7 @@ description: >-
 
 ## Why this exists
 
-SI readers act on the steps. The steps cannot name every case. A short reason in plain English tells the reader what the step is for, so they can judge a case the steps miss. ASD-STE100 Simplified Technical English gives each step one checkable shape: one instruction, the verb first, few words, one word for one meaning. Plain English for the reason follows Orwell: short words, active voice, and no extra word.
+SI readers act on the steps. The steps cannot name every case. A short reason in plain English tells the reader what the step is for, so they can judge a case the steps miss. ASD-STE100 Simplified Technical English gives each step one checkable shape: one instruction, the verb first, few words, one word for one meaning. Plain English keeps the reason short: short words, active voice, and no extra word.
 
 ## When / skip
 
