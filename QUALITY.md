@@ -49,14 +49,16 @@ Never:    decorative diagrams, or diagram + full prose of the same edges
 
 Skills and backlog docs (`stellar-spacemap`, etc.) follow the same default; human-facing deliverables may use mermaid when the doc *is* the product and the bar above is met.
 
-## Formal-first progressive disclosure
+## Progressive disclosure
 
 ```text
-SKILL.md (formal + mixed English in brackets)  = default agent context
-references/english-*.md                        = expand only if formal insufficient
+SKILL.md                  = default agent context (skill writing style in AGENTS.md)
+references/english-*.md   = long English, load only if the skill body is not enough
 ```
 
 Do **not** dual-load both by default.
+
+Procedure steps in `SKILL.md` follow [Skill writing style](AGENTS.md#skill-writing-style): one STE sentence per step and a plain-English `Why:` line. This section still says where long English goes.
 
 ## Cross-cutting pre-filters (no paste-duplication)
 
@@ -90,7 +92,7 @@ Distill install leftovers live under [archive/distill/](archive/distill/README.m
 
 | Asset | Target |
 |-------|--------|
-| `SKILL.md` | ≲ 200 lines formal-first |
+| `SKILL.md` | ≲ 200 lines |
 | Deep detail | `references/` |
 | Project-specific | `examples/overlays/` only |
 

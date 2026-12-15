@@ -197,6 +197,7 @@ These aliases stay on disk with discovery off (`disable-model-invocation: true`)
 | [master-planner](master-planner/SKILL.md)               | Master plan = friction-removing automation web; scan library, pull pack, Orwell-tweak overlays, ontology for complex repos |
 | [bdd-strategizer](bdd-strategizer/SKILL.md)             | Core-first BDD/TDD decomposition for large refactors |
 | [author-workflow-skill](author-workflow-skill/SKILL.md) | Author new well-formed `SKILL.md` files              |
+| [ste-orwell-writing](ste-orwell-writing/SKILL.md) | Write skill steps in Simplified Technical English and the reason in plain English |
 | [semantic-name](semantic-name/SKILL.md) | Name the thing for its job in this context; Gate is not a default label |
 | [dual-copy-skill-publish](dual-copy-skill-publish/SKILL.md) | Sync skill trees between project and portable library (or symlink) |
 | [skill-rename-propagation](skill-rename-propagation/SKILL.md) | One-pass rename across folder, rules, packs, indexes, consumers |
@@ -277,7 +278,7 @@ Copy overlays from [examples/overlays/](examples/overlays/) when adapting skills
 
 ```
 my-skill/
-├── SKILL.md          # Required — formal-first SoT (frontmatter + procedure)
+├── SKILL.md          # Required — frontmatter + procedure (skill writing style in AGENTS.md)
 ├── references/       # English expansion / templates — load only if formal insufficient
 ├── scripts/          # Optional utilities agents can run
 └── templates/        # Optional briefs, configs
@@ -285,9 +286,11 @@ my-skill/
 
 Descriptions must be **third-person**, **specific**, and include **trigger terms** — agents route on `description`, not the title.
 
-**Formal-first:** prefer dense AppGenMathPhyLang-style headers + tables/diagrams in `SKILL.md`; put full plain English in `references/` and instruct agents to expand **only if** the formal spec is ambiguous. See [QUALITY.md](QUALITY.md).
+**Procedure text:** STE steps and a plain-English `Why:` line ([skill writing style](AGENTS.md#skill-writing-style)). Start from [author-workflow-skill/templates/SKILL.md](author-workflow-skill/templates/SKILL.md). A formal header may stay when a symbol carries a rule a sentence cannot. Put long English in `references/` and expand only if the skill body is not enough ([QUALITY.md](QUALITY.md)).
 
 Author new skills with [author-workflow-skill](author-workflow-skill/SKILL.md).
+
+**Credit:** the step shape in [ste-orwell-writing](ste-orwell-writing/SKILL.md) is ASD-STE100 Simplified Technical English. The plain-English reason follows George Orwell: short words, active voice, and no extra word. Skill bodies state the rules and do not name the authors.
 
 ### Portable workflows (Grok `.rhai`)
 
@@ -349,7 +352,7 @@ Some skills ship a thin **`.mdc` router** in [`rules/`](rules/) for `alwaysApply
 
 If you've lost a battle worth documenting, contribute the win:
 
-1. Keep `SKILL.md` under ~200 lines formal-first (hard ceiling ~500); put depth in `references/` or `examples/`.
+1. Keep `SKILL.md` under ~200 lines (hard ceiling ~500); put depth in `references/` or `examples/`. Write procedure steps in the [skill writing style](AGENTS.md#skill-writing-style).
 2. **No project-specific paths in skill bodies** — use [examples/](examples/README.md) for overlays and provenance.
 3. Prefer linking between skills over duplicating guardrails.
 4. Include concrete verification steps and anti-patterns — especially the ones that cost you a day.
